@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Citamática — El motor de citas por WhatsApp para clínicas en Costa Rica</title>
+  <meta name="description" content="Citamática convierte el WhatsApp de tu clínica en pacientes agendados, recuperados y que pagan. Respuestas al instante, recordatorios para reducir ausencias y reactivación automática de pacientes — en español, 24/7. Garantizado: si no recupera más de lo que cuesta, no pagás." />
+  <meta name="keywords" content="WhatsApp clínicas Costa Rica, agenda de citas automática, recordatorio de citas, recepcionista virtual, IA para clínicas, spa médico, dental, San José, Escazú, Santa Ana" />
+  <meta name="theme-color" content="#0A5C8A" />
+  <meta property="og:title" content="Citamática — Motor de citas por WhatsApp para clínicas" />
+  <meta property="og:description" content="Respuestas al instante, recordatorios y reactivación de pacientes por WhatsApp — en español, 24/7. Garantizado." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <noscript><style>[data-reveal]{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body>
+
+  <!-- Scroll progress bar -->
+  <div class="scrollbar" id="scrollbar" aria-hidden="true"></div>
+
+  <!-- Announcement bar -->
+  <div class="topbar">
+    <span data-es="🚀 Aceptando las primeras 3 clínicas en San José a precio fundador — cupos limitados" data-en="🚀 Onboarding the first 3 clinics in San José at a founding price — limited spots">🚀 Aceptando las primeras 3 clínicas en San José a precio fundador — cupos limitados</span>
+  </div>
+
+  <!-- Navbar -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#hero" class="brand" aria-label="Citamática">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="34" height="34"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#13A4C9"/><stop offset="1" stop-color="#0A5C8A"/></linearGradient></defs><path d="M16 3C9 3 3.5 7.9 3.5 14c0 3.5 1.9 6.6 4.9 8.6L7 28l6-3.1c1 .2 2 .3 3 .3 7 0 12.5-4.9 12.5-11S23 3 16 3z" fill="url(#g)"/><path d="M11 13.5h7M11 17h4.5" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg>
+        </span>
+        <span class="brand__text">Cita<span class="brand__accent">mática</span></span>
+      </a>
+
+      <nav class="nav__links" id="navLinks">
+        <a href="#problem" data-es="El problema" data-en="The Problem">El problema</a>
+        <a href="#demo" data-es="Probalo" data-en="Live Demo">Probalo</a>
+        <a href="#cases" data-es="Casos" data-en="Case Studies">Casos</a>
+        <a href="#pricing" data-es="Precios" data-en="Pricing">Precios</a>
+        <a href="#faq" data-es="Preguntas" data-en="FAQ">Preguntas</a>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="langbtn" id="langToggle" aria-label="Switch language">
+          <span data-es="EN" data-en="ES">EN</span>
+        </button>
+        <a href="#contact" class="btn btn--primary btn--sm" data-es="Diagnóstico gratis" data-en="Free Audit">Diagnóstico gratis</a>
+        <button class="burger" id="burger" aria-label="Menú" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+    <div class="nav__scrim" id="navScrim" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <span class="pill" data-reveal data-es="Motor de citas por WhatsApp · Hecho para Costa Rica" data-en="WhatsApp Booking Engine · Built for Costa Rica">Motor de citas por WhatsApp · Hecho para Costa Rica</span>
+          <h1 data-reveal data-es="No solo contestamos tu WhatsApp. Lo convertimos en pacientes agendados que vuelven y pagan." data-en="We don't just answer your WhatsApp. We turn it into booked, returning, paying patients.">No solo contestamos tu WhatsApp. Lo convertimos en pacientes agendados que vuelven y pagan.</h1>
+          <p class="hero__sub" data-reveal data-es="Citamática es un motor de citas listo para usar para clínicas en Costa Rica. Responde al instante, agenda 24/7, recuerda las citas para que los pacientes lleguen — y reactiva automáticamente a los que dejaron de venir. Todo por WhatsApp, en español tico. Y te lo garantizamos: si no recupera más de lo que cuesta, no pagás." data-en="Citamática is a done-for-you booking engine for Costa Rican clinics. It replies instantly, books 24/7, reminds patients so they show up — and automatically wins back the ones who stopped coming. All on WhatsApp, in local Spanish. Guaranteed: if it doesn't recover more than it costs, you don't pay.">Citamática es un motor de citas listo para usar para clínicas en Costa Rica. Responde al instante, agenda 24/7, recuerda las citas para que los pacientes lleguen — y reactiva automáticamente a los que dejaron de venir. Todo por WhatsApp, en español tico. Y te lo garantizamos: si no recupera más de lo que cuesta, no pagás.</p>
+          <div class="hero__cta" data-reveal>
+            <a href="#contact" class="btn btn--primary" data-es="Calculá cuánto estás perdiendo — gratis" data-en="Get my free Revenue-Leak Audit">Calculá cuánto estás perdiendo — gratis</a>
+            <a href="#demo" class="btn btn--ghost" data-es="Probá la demo" data-en="See the live demo">Probá la demo</a>
+          </div>
+          <ul class="hero__trust" data-reveal>
+            <li><strong data-es="Garantizado" data-en="Guaranteed">Garantizado</strong><span data-es="o no pagás" data-en="or you don't pay">o no pagás</span></li>
+            <li><strong>24/7</strong><span data-es="Agenda y reactiva" data-en="Books & wins back">Agenda y reactiva</span></li>
+            <li><strong>ES/EN</strong><span data-es="Español tico" data-en="Local Spanish">Español tico</span></li>
+          </ul>
+        </div>
+
+        <div class="hero__phone" data-reveal>
+          <div class="phone">
+            <div class="phone__notch"></div>
+            <div class="phone__screen">
+              <div class="wa__head">
+                <div class="wa__avatar">C</div>
+                <div class="wa__meta">
+                  <strong data-es="Clínica Estética Glow" data-en="Glow Aesthetic Clinic">Clínica Estética Glow</strong>
+                  <span class="wa__online" data-es="en línea · responde al instante" data-en="online · replies instantly">en línea · responde al instante</span>
+                </div>
+              </div>
+              <div class="wa__body" id="waBody"></div>
+            </div>
+          </div>
+          <div class="hero__badge hero__badge--1" data-es="Cita confirmada ✓" data-en="Booking confirmed ✓">Cita confirmada ✓</div>
+          <div class="hero__badge hero__badge--2" data-es="+1 cita 💸" data-en="+1 appointment 💸">+1 cita 💸</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust strip -->
+    <section class="strip">
+      <div class="container strip__inner">
+        <span class="strip__label" data-es="Hecho para clínicas y spas en Costa Rica" data-en="Built for Costa Rican clinics & spas">Hecho para clínicas y spas en Costa Rica</span>
+        <div class="strip__items">
+          <span>San José</span><span>Escazú</span><span>Santa Ana</span><span>Heredia</span><span>Cartago</span><span>Alajuela</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Problem -->
+    <section class="section" id="problem">
+      <div class="container">
+        <div class="section__head" data-reveal>
+          <span class="eyebrow" data-es="La fuga invisible" data-en="The hidden leak">La fuga invisible</span>
+          <h2 data-es="No perdés pacientes por tu servicio. Los perdés en el silencio entre el «hola» y tu respuesta." data-en="You're not losing patients because of your service. You lose them in the silence between “hello” and your reply.">No perdés pacientes por tu servicio. Los perdés en el silencio entre el «hola» y tu respuesta.</h2>
+          <p data-es="En Costa Rica todo pasa por WhatsApp. Cuando una clínica responde tarde — o no responde — el paciente simplemente agenda en otro lado. Los números son duros:" data-en="In Costa Rica, everything runs on WhatsApp. When a clinic replies late — or never — the patient just books elsewhere. The numbers are brutal:">En Costa Rica todo pasa por WhatsApp. Cuando una clínica responde tarde — o no responde — el paciente simplemente agenda en otro lado. Los números son duros:</p>
+        </div>
+        <div class="grid grid--4">
+          <article class="stat" data-reveal>
+            <div class="stat__num" data-count="98" data-suffix="%">98%</div>
+            <p data-es="de los ticos usan WhatsApp como canal principal." data-en="of Costa Ricans use WhatsApp as their main channel.">de los ticos usan WhatsApp como canal principal.</p>
+          </article>
+          <article class="stat" data-reveal>
+            <div class="stat__num" data-count="67" data-suffix="%">67%</div>
+            <p data-es="espera respuesta en menos de una hora — o se va." data-en="expect a reply within an hour — or they move on.">espera respuesta en menos de una hora — o se va.</p>
+          </article>
+          <article class="stat" data-reveal>
+            <div class="stat__num" data-count="80" data-suffix="%">80%</div>
+            <p data-es="menos conversión si respondés después de 5 minutos." data-en="lower conversion when you reply after 5 minutes.">menos conversión si respondés después de 5 minutos.</p>
+          </article>
+          <article class="stat" data-reveal>
+            <div class="stat__num" data-count="25" data-suffix="%">25%</div>
+            <p data-es="de los ingresos se pierden por ausencias y citas olvidadas." data-en="of revenue lost to no-shows & forgotten appointments.">de los ingresos se pierden por ausencias y citas olvidadas.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Solution -->
+    <section class="section section--alt" id="solution">
+      <div class="container">
+        <div class="section__head" data-reveal>
+          <span class="eyebrow" data-es="El motor" data-en="The engine">El motor</span>
+          <h2 data-es="La mayoría de herramientas paran en la primera cita. Citamática sigue generando — mucho después." data-en="Most tools stop at the first booking. Citamática keeps earning — long after.">La mayoría de herramientas paran en la primera cita. Citamática sigue generando — mucho después.</h2>
+        </div>
+        <div class="grid grid--4">
+          <article class="card feature feature--hero" data-reveal>
+            <span class="feature__badge" data-es="Solo Citamática" data-en="Only Citamática">Solo Citamática</span>
+            <div class="feature__icon">💎</div>
+            <h3 data-es="El Motor de Reactivación" data-en="The Win-Back Engine">El Motor de Reactivación</h3>
+            <p data-es="Aquí está la plata escondida. Citamática revisa tu lista de pacientes viejos y escribe automáticamente a todos los que no han vuelto en 60, 90 o 120 días con un mensaje cálido y personal por WhatsApp para que reagenden. Estás sentado sobre una mina de oro de pacientes — nosotros los traemos de vuelta." data-en="This is where the real money hides. Citamática scans your old patient list and automatically messages everyone who hasn't returned in 60, 90, or 120 days with a warm, personal WhatsApp nudge to rebook. You're sitting on a goldmine of past patients — we bring them back.">Aquí está la plata escondida. Citamática revisa tu lista de pacientes viejos y escribe automáticamente a todos los que no han vuelto en 60, 90 o 120 días con un mensaje cálido y personal por WhatsApp para que reagenden. Estás sentado sobre una mina de oro de pacientes — nosotros los traemos de vuelta.</p>
+          </article>
+          <article class="card feature" data-reveal>
+            <div class="feature__icon">⚡</div>
+            <h3 data-es="Respuesta y agenda al instante" data-en="Instant reply & booking">Respuesta y agenda al instante</h3>
+            <p data-es="Un mensaje nuevo, una llamada perdida, un formulario o un DM de Instagram — respondido en segundos, calificado y agendado. 24/7, conversaciones ilimitadas a la vez, en español. Antes de que escriban a la competencia." data-en="A new message, missed call, web form or Instagram DM — answered in seconds, qualified, and booked. 24/7, unlimited chats at once, in Spanish. Before they ever text a competitor.">Un mensaje nuevo, una llamada perdida, un formulario o un DM de Instagram — respondido en segundos, calificado y agendado. 24/7, conversaciones ilimitadas a la vez, en español. Antes de que escriban a la competencia.</p>
+          </article>
+          <article class="card feature" data-reveal>
+            <div class="feature__icon">🔔</div>
+            <h3 data-es="Recordatorios anti-ausencias" data-en="No-show reminders">Recordatorios anti-ausencias</h3>
+            <p data-es="Confirmación automática, un recordatorio 24 horas antes y reagenda con un toque — para que las sillas que agendaste de verdad se llenen. Sin que tu equipo haga una sola llamada." data-en="Automatic confirmation, a friendly reminder 24h before, and one-tap rescheduling — so the chairs you booked actually fill. No phone calls from your staff.">Confirmación automática, un recordatorio 24 horas antes y reagenda con un toque — para que las sillas que agendaste de verdad se llenen. Sin que tu equipo haga una sola llamada.</p>
+          </article>
+          <article class="card feature" data-reveal>
+            <div class="feature__icon">📈</div>
+            <h3 data-es="Reagenda y venta inteligente" data-en="Smart rebook & upsell">Reagenda y venta inteligente</h3>
+            <p data-es="Citamática invita a los pacientes a reagendar en el momento ideal para su siguiente sesión y ofrece con tacto el paquete o membresía adecuada — subiendo el ingreso por paciente sin ser insistente." data-en="Citamática nudges patients to rebook at the perfect retreatment window and gently offers the right package or membership — lifting revenue per patient without feeling pushy.">Citamática invita a los pacientes a reagendar en el momento ideal para su siguiente sesión y ofrece con tacto el paquete o membresía adecuada — subiendo el ingreso por paciente sin ser insistente.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Demo -->
+    <section class="section" id="demo">
+      <div class="container">
+        <div class="section__head" data-reveal>
+          <span class="eyebrow" data-es="Vealo usted mismo" data-en="See it for yourself">Vealo usted mismo</span>
+          <h2 data-es="Hablá con Citamática. Tocá una pregunta y mirá cómo responde como tu mejor recepcionista." data-en="Talk to Citamática. Tap a question — watch it reply like your best receptionist.">Hablá con Citamática. Tocá una pregunta y mirá cómo responde como tu mejor recepcionista.</h2>
+        </div>
+        <div class="demo" data-reveal>
+          <div class="demo__phone">
+            <div class="phone phone--demo">
+              <div class="phone__notch"></div>
+              <div class="phone__screen">
+                <div class="wa__head">
+                  <div class="wa__avatar">C</div>
+                  <div class="wa__meta">
+                    <strong data-es="Citamática · Clínica Demo" data-en="Citamática · Demo Clinic">Citamática · Clínica Demo</strong>
+                    <span class="wa__online" data-es="en línea" data-en="online">en línea</span>
+                  </div>
+                </div>
+                <div class="wa__body wa__body--demo" id="demoBody"></div>
+              </div>
+            </div>
+          </div>
+          <div class="demo__side">
+            <p class="demo__hint" data-es="Tocá cualquier pregunta que haría un paciente real:" data-en="Tap any question a real patient would ask:">Tocá cualquier pregunta que haría un paciente real:</p>
+            <div class="demo__chips" id="demoChips"></div>
+            <p class="demo__foot" data-es="Esto es solo una probadita. La Citamática real se entrena con los tratamientos, precios, horarios y tono exactos de tu clínica." data-en="This is a small taste. The real Citamática is trained on your clinic's exact treatments, prices, hours and tone.">Esto es solo una probadita. La Citamática real se entrena con los tratamientos, precios, horarios y tono exactos de tu clínica.</p>
+            <a href="#contact" class="btn btn--primary" data-es="Lo quiero para mi clínica" data-en="I want this for my clinic">Lo quiero para mi clínica</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="section section--alt" id="how">
+      <div class="container">
+        <div class="section__head" data-reveal>
+          <span class="eyebrow" data-es="Instalación simple" data-en="Simple setup">Instalación simple</span>
+          <h2 data-es="Listo en días — y casi no movés un dedo." data-en="Live in days — and you barely lift a finger.">Listo en días — y casi no movés un dedo.</h2>
+        </div>
+        <div class="steps">
+          <div class="step" data-reveal><span class="step__n">1</span><h3 data-es="Diagnóstico gratis" data-en="Free audit">Diagnóstico gratis</h3><p data-es="Calculamos exactamente cuánto está perdiendo tu clínica por respuestas lentas y ausencias." data-en="We estimate exactly how much your clinic is losing to slow replies and no-shows.">Calculamos exactamente cuánto está perdiendo tu clínica por respuestas lentas y ausencias.</p></div>
+          <div class="step" data-reveal><span class="step__n">2</span><h3 data-es="Conectamos WhatsApp" data-en="We connect WhatsApp">Conectamos WhatsApp</h3><p data-es="Instalamos Citamática en tu número y la entrenamos con tus tratamientos, precios y tono." data-en="We set Citamática up on your number and train it on your treatments, prices and tone.">Instalamos Citamática en tu número y la entrenamos con tus tratamientos, precios y tono.</p></div>
+          <div class="step" data-reveal><span class="step__n">3</span><h3 data-es="Empieza a agendar" data-en="It books patients">Empieza a agendar</h3><p data-es="Citamática responde, califica y agenda directo en tu calendario — día y noche." data-en="Citamática replies, qualifies and books straight into your calendar — day and night.">Citamática responde, califica y agenda directo en tu calendario — día y noche.</p></div>
+          <div class="step" data-reveal><span class="step__n">4</span><h3 data-es="Recibís el reporte" data-en="You get the report">Recibís el reporte</h3><p data-es="Cada mes: mensajes atendidos, citas agendadas e ingresos recuperados." data-en="Each month: messages handled, appointments booked, revenue recovered.">Cada mes: mensajes atendidos, citas agendadas e ingresos recuperados.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Case Studies -->
+    <section class="section" id="cases">
+      <div class="container">
+        <div class="section__head" data-reveal>
+          <span class="eyebrow" data-es="Casos de éxito" data-en="Case studies">Casos de éxito</span>
+          <h2 data-es="Problemas reales. Números reales. Alivio real." data-en="Real problems. Real numbers. Real relief.">Problemas reales. Números reales. Alivio real.</h2>
+          <p class="muted" data-es="Resultados representativos basados en escenarios comunes de clínicas en Costa Rica." data-en="Representative results based on common clinic scenarios in Costa Rica.">Resultados representativos basados en escenarios comunes de clínicas en Costa Rica.</p>
+        </div>
+        <div class="grid grid--3">
+          <article class="case card" data-reveal>
+            <span class="case__tag" data-es="Spa médico · Escazú" data-en="Med Spa · Escazú">Spa médico · Escazú</span>
+            <h3 data-es="«Las noches eran un hueco negro de mensajes sin contestar.»" data-en="“Our evenings were a black hole of missed messages.”">«Las noches eran un hueco negro de mensajes sin contestar.»</h3>
+            <ul class="case__list">
+              <li><strong data-es="Problema:" data-en="Problem:">Problema:</strong> <span data-es="Más de 30 mensajes después de las 7pm quedaban sin respuesta hasta la mañana." data-en="30+ messages after 7pm went unanswered until morning.">Más de 30 mensajes después de las 7pm quedaban sin respuesta hasta la mañana.</span></li>
+              <li><strong data-es="Con Citamática:" data-en="With Citamática:">Con Citamática:</strong> <span data-es="Cada mensaje nocturno respondido y agendado al instante." data-en="Every after-hours message answered & booked instantly.">Cada mensaje nocturno respondido y agendado al instante.</span></li>
+            </ul>
+            <div class="case__result"><strong data-count="38" data-suffix="%">38%</strong><span data-es="más citas del tráfico nocturno" data-en="more bookings from evening traffic">más citas del tráfico nocturno</span></div>
+          </article>
+
+          <article class="case card" data-reveal>
+            <span class="case__tag" data-es="Clínica dental · San José" data-en="Dental Clinic · San José">Clínica dental · San José</span>
+            <h3 data-es="«Las ausencias se comían un cuarto del día.»" data-en="“No-shows were eating a quarter of our day.”">«Las ausencias se comían un cuarto del día.»</h3>
+            <ul class="case__list">
+              <li><strong data-es="Problema:" data-en="Problem:">Problema:</strong> <span data-es="Los pacientes olvidaban las citas; el equipo no tenía tiempo de llamar a recordar." data-en="Patients forgot appointments; staff had no time to call & remind.">Los pacientes olvidaban las citas; el equipo no tenía tiempo de llamar a recordar.</span></li>
+              <li><strong data-es="Con Citamática:" data-en="With Citamática:">Con Citamática:</strong> <span data-es="Confirmación automática + recordatorio 24h + reagenda fácil." data-en="Auto confirmation + 24h reminder + easy reschedule.">Confirmación automática + recordatorio 24h + reagenda fácil.</span></li>
+            </ul>
+            <div class="case__result"><strong data-prefix="−" data-count="61" data-suffix="%">−61%</strong><span data-es="menos ausencias en 6 semanas" data-en="drop in no-shows in 6 weeks">menos ausencias en 6 semanas</span></div>
+          </article>
+
+          <article class="case card" data-reveal>
+            <span class="case__tag" data-es="Clínica estética · Santa Ana" data-en="Aesthetic Clinic · Santa Ana">Clínica estética · Santa Ana</span>
+            <h3 data-es="«Los clientes de Instagram se enfriaban antes de responder.»" data-en="“Instagram leads went cold before we replied.”">«Los clientes de Instagram se enfriaban antes de responder.»</h3>
+            <ul class="case__list">
+              <li><strong data-es="Problema:" data-en="Problem:">Problema:</strong> <span data-es="Los DM de los anuncios se acumulaban; la ventana de 5 minutos siempre se perdía." data-en="DMs from ads piled up; the 5-minute window was always missed.">Los DM de los anuncios se acumulaban; la ventana de 5 minutos siempre se perdía.</span></li>
+              <li><strong data-es="Con Citamática:" data-en="With Citamática:">Con Citamática:</strong> <span data-es="Cada DM respondido en segundos, calificado y agendado." data-en="Every DM answered in seconds, qualified, and booked.">Cada DM respondido en segundos, calificado y agendado.</span></li>
+            </ul>
+            <div class="case__result"><strong data-count="3" data-suffix="x">3x</strong><span data-es="más prospectos convertidos en citas" data-en="more leads turned into appointments">más prospectos convertidos en citas</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why -->
+    <section class="section section--dark" id="why">
+      <div class="container">
+        <div class="section__head" data-reveal>
+          <span class="eyebrow" data-es="Por qué Citamática" data-en="Why Citamática">Por qué Citamática</span>
+          <h2 data-es="Hecho para Costa Rica — no traducido para Costa Rica." data-en="Built for Costa Rica — not translated for it.">Hecho para Costa Rica — no traducido para Costa Rica.</h2>
+        </div>
+        <div class="grid grid--3">
+          <div class="why" data-reveal><h3 data-es="🗣️ Español tico de verdad" data-en="🗣️ Real local Spanish">🗣️ Español tico de verdad</h3><p data-es="Entiende y responde en el español de Costa Rica (con su «mae» y «con gusto»), detectando el idioma del paciente automáticamente." data-en="Understands and replies in natural Costa Rican Spanish, detecting each patient's language automatically.">Entiende y responde en el español de Costa Rica (con su «mae» y «con gusto»), detectando el idioma del paciente automáticamente.</p></div>
+          <div class="why" data-reveal><h3 data-es="🔒 Seguro y responsable" data-en="🔒 Safe & compliant">🔒 Seguro y responsable</h3><p data-es="Nada de consejos médicos — solo agenda e información. Respeta la privacidad y las solicitudes de no contacto." data-en="No medical advice — scheduling and info only. Respects privacy and honours opt-outs.">Nada de consejos médicos — solo agenda e información. Respeta la privacidad y las solicitudes de no contacto.</p></div>
+          <div class="why" data-reveal><h3 data-es="📅 Se adapta a tus herramientas" data-en="📅 Fits your tools">📅 Se adapta a tus herramientas</h3><p data-es="Se conecta con tu calendario o sistema de clínica actual. Tu equipo no aprende nada nuevo." data-en="Connects to your existing calendar or clinic software. Nothing new for your team to learn.">Se conecta con tu calendario o sistema de clínica actual. Tu equipo no aprende nada nuevo.</p></div>
+          <div class="why" data-reveal><h3 data-es="⚙️ Todo hecho por nosotros" data-en="⚙️ Fully done-for-you">⚙️ Todo hecho por nosotros</h3><p data-es="Nosotros lo construimos, lo entrenamos y lo mantenemos. Vos solo ves llegar las citas." data-en="We build it, train it, and maintain it. You just watch the bookings roll in.">Nosotros lo construimos, lo entrenamos y lo mantenemos. Vos solo ves llegar las citas.</p></div>
+          <div class="why" data-reveal><h3 data-es="💸 Se paga solo" data-en="💸 Pays for itself">💸 Se paga solo</h3><p data-es="Una cita recuperada por semana normalmente cubre toda la mensualidad." data-en="One recovered booking a week usually covers the whole monthly fee.">Una cita recuperada por semana normalmente cubre toda la mensualidad.</p></div>
+          <div class="why" data-reveal><h3 data-es="🚀 Crece con vos" data-en="🚀 Scales with you">🚀 Crece con vos</h3><p data-es="Atiende conversaciones ilimitadas a la vez — una clínica o varias sucursales." data-en="Handles unlimited chats at once — one clinic or many branches.">Atiende conversaciones ilimitadas a la vez — una clínica o varias sucursales.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Results -->
+    <section class="section results">
+      <div class="container grid grid--3">
+        <div class="result" data-reveal><div class="result__num" data-count="35" data-suffix="%">35%</div><p data-es="de los mensajes perdidos fuera de horario, recuperados en promedio." data-en="of after-hours missed enquiries recovered, on average.">de los mensajes perdidos fuera de horario, recuperados en promedio.</p></div>
+        <div class="result" data-reveal><div class="result__num" data-prefix="‹" data-count="60" data-suffix="s">‹60s</div><p data-es="tiempo promedio de primera respuesta, día o noche." data-en="average first-reply time, day or night.">tiempo promedio de primera respuesta, día o noche.</p></div>
+        <div class="result" data-reveal><div class="result__num" data-count="0">0</div><p data-es="mensajes sin responder — cada paciente recibe respuesta." data-en="missed messages — every patient gets an answer.">mensajes sin responder — cada paciente recibe respuesta.</p></div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section section--alt" id="pricing">
+      <div class="container">
+        <div class="section__head" data-reveal>
+          <span class="eyebrow" data-es="Precios" data-en="Pricing">Precios</span>
+          <h2 data-es="El único sistema para clínicas que se paga solo — garantizado." data-en="The only clinic system that pays for itself — guaranteed.">El único sistema para clínicas que se paga solo — garantizado.</h2>
+          <p data-es="Un recepcionista cuesta unos $1.600/mes y atiende una conversación a la vez. Citamática atiende ilimitadas, agenda y reactiva pacientes perdidos — por una fracción. Y sin riesgo." data-en="A receptionist costs ~$1,600/month and handles one chat at a time. Citamática handles unlimited, books, and wins back lost patients — for a fraction. And it's risk-free.">Un recepcionista cuesta unos $1.600/mes y atiende una conversación a la vez. Citamática atiende ilimitadas, agenda y reactiva pacientes perdidos — por una fracción. Y sin riesgo.</p>
+          <div class="guarantee" data-reveal>
+            <span class="guarantee__icon">🛡️</span>
+            <span data-es="Nuestra promesa: en tus primeros 60 días, si Citamática no recupera más ingresos de lo que cuesta, no pagás. El riesgo es nuestro, no tuyo." data-en="Our promise: in your first 60 days, if Citamática doesn't recover more revenue than it costs, you don't pay. The risk is ours, not yours.">Nuestra promesa: en tus primeros 60 días, si Citamática no recupera más ingresos de lo que cuesta, no pagás. El riesgo es nuestro, no tuyo.</span>
+          </div>
+        </div>
+        <div class="grid grid--3 pricing">
+          <article class="card price" data-reveal>
+            <h3 data-es="Inicial" data-en="Starter">Inicial</h3>
+            <div class="price__amt"><span class="price__cur">$</span>129<span class="price__per" data-es="/mes" data-en="/mo">/mes</span></div>
+            <p class="price__setup" data-es="+ $300 de instalación única" data-en="+ $300 one-time setup">+ $300 de instalación única</p>
+            <ul>
+              <li data-es="Agente de respuesta instantánea en WhatsApp" data-en="WhatsApp instant-reply agent">Agente de respuesta instantánea en WhatsApp</li>
+              <li data-es="Recordatorios anti-ausencias" data-en="No-show reminders">Recordatorios anti-ausencias</li>
+              <li data-es="Agenda en tu calendario" data-en="Calendar booking">Agenda en tu calendario</li>
+              <li data-es="Reporte mensual" data-en="Monthly report">Reporte mensual</li>
+            </ul>
+            <a href="#contact" class="btn btn--ghost btn--full" data-es="Empezar" data-en="Start now">Empezar</a>
+          </article>
+
+          <article class="card price price--featured" data-reveal>
+            <span class="price__tag" data-es="Más popular" data-en="Most popular">Más popular</span>
+            <h3 data-es="Crecimiento" data-en="Growth">Crecimiento</h3>
+            <div class="price__amt"><span class="price__cur">$</span>249<span class="price__per" data-es="/mes" data-en="/mo">/mes</span></div>
+            <p class="price__setup" data-es="+ $600 de instalación única" data-en="+ $600 one-time setup">+ $600 de instalación única</p>
+            <ul>
+              <li data-es="Todo lo de Inicial" data-en="Everything in Starter">Todo lo de Inicial</li>
+              <li data-es="El Motor de Reactivación de pacientes" data-en="The patient Win-Back Engine">El Motor de Reactivación de pacientes</li>
+              <li data-es="Captura de Instagram y formularios" data-en="Instagram & web-form capture">Captura de Instagram y formularios</li>
+              <li data-es="Soporte y ajustes prioritarios" data-en="Priority tuning & support">Soporte y ajustes prioritarios</li>
+            </ul>
+            <a href="#contact" class="btn btn--primary btn--full" data-es="Empezar ahora" data-en="Get started">Empezar ahora</a>
+          </article>
+
+          <article class="card price" data-reveal>
+            <h3 data-es="Multi-sucursal" data-en="Multi-branch">Multi-sucursal</h3>
+            <div class="price__amt"><span class="price__cur">$</span>399<span class="price__per" data-es="/mes" data-en="/mo">/mes</span></div>
+            <p class="price__setup" data-es="+ instalación a medida" data-en="+ custom setup">+ instalación a medida</p>
+            <ul>
+              <li data-es="Todo lo de Crecimiento" data-en="Everything in Growth">Todo lo de Crecimiento</li>
+              <li data-es="Varias sucursales y números" data-en="Multiple branches & numbers">Varias sucursales y números</li>
+              <li data-es="Gerente de cuenta dedicado" data-en="Dedicated account manager">Gerente de cuenta dedicado</li>
+              <li data-es="Integraciones a medida" data-en="Custom integrations">Integraciones a medida</li>
+            </ul>
+            <a href="#contact" class="btn btn--ghost btn--full" data-es="Hablemos" data-en="Talk to us">Hablemos</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section" id="testimonials">
+      <div class="container">
+        <div class="section__head" data-reveal>
+          <span class="eyebrow" data-es="Lo que dicen los dueños" data-en="What clinic owners say">Lo que dicen los dueños</span>
+          <h2 data-es="Estaban cansados de ver pacientes escaparse. Hasta que pararon la fuga." data-en="They were tired of watching patients slip away. Then they stopped.">Estaban cansados de ver pacientes escaparse. Hasta que pararon la fuga.</h2>
+          <p class="muted" data-es="(Historias de clientes fundadores — tu clínica podría ser la próxima.)" data-en="(Founding-client stories — your clinic could be the next one here.)">(Historias de clientes fundadores — tu clínica podría ser la próxima.)</p>
+        </div>
+        <div class="grid grid--3 tgrid">
+          <blockquote class="card quote" data-reveal>
+            <div class="quote__stars">★★★★★</div>
+            <p data-es="«Sinceramente, me sentía mal cada mañana abriendo WhatsApp y viendo 20 mensajes que nunca contesté. Cada uno era una persona que quería confiarnos su rostro — y la dejábamos en visto. Citamática lo cambió de la noche a la mañana. Ahora cada mensaje recibe una respuesta cálida en segundos, hasta cuando estoy dormida.»" data-en="“Honestly, I used to feel guilty every morning opening WhatsApp to 20 messages I never answered. Citamática changed that overnight.”">«Sinceramente, me sentía mal cada mañana abriendo WhatsApp y viendo 20 mensajes que nunca contesté. Cada uno era una persona que quería confiarnos su rostro — y la dejábamos en visto. Citamática lo cambió de la noche a la mañana. Ahora cada mensaje recibe una respuesta cálida en segundos, hasta cuando estoy dormida.»</p>
+            <footer><span class="quote__av">L</span><span class="quote__who"><strong>Laura Jiménez</strong><span data-es="Dueña · Clínica Estética, Escazú" data-en="Owner · Aesthetic Clinic, Escazú">Dueña · Clínica Estética, Escazú</span></span></footer>
+          </blockquote>
+
+          <blockquote class="card quote" data-reveal>
+            <div class="quote__stars">★★★★★</div>
+            <p data-es="«Lo que me convenció no fue la tecnología — fue que por fin entendió cómo hablan nuestros pacientes. Aquí la gente escribe como habla, con su «mae» y «con mucho gusto». Citamática lo capta y responde igual; de verdad creen que es una de mis muchachas en recepción. Las ausencias bajaron tanto que abrí dos espacios más al día.»" data-en="“What sold me wasn't the tech — it finally understood how our patients talk. My no-shows dropped so much I added two new slots a day.”">«Lo que me convenció no fue la tecnología — fue que por fin entendió cómo hablan nuestros pacientes. Aquí la gente escribe como habla, con su «mae» y «con mucho gusto». Citamática lo capta y responde igual; de verdad creen que es una de mis muchachas en recepción. Las ausencias bajaron tanto que abrí dos espacios más al día.»</p>
+            <footer><span class="quote__av">C</span><span class="quote__who"><strong>Carlos Mora</strong><span data-es="Gerente · Spa Médico, San José" data-en="Manager · Med Spa, San José">Gerente · Spa Médico, San José</span></span></footer>
+          </blockquote>
+
+          <blockquote class="card quote" data-reveal>
+            <div class="quote__stars">★★★★★</div>
+            <p data-es="«Gasto miles en anuncios de Instagram cada mes. La fuga nunca fueron los anuncios — era que nadie respondía los DM lo suficientemente rápido en la noche. Literalmente pagábamos para mandar pacientes a la competencia. En la primera semana con Citamática, tres citas salieron de mensajes que llegaron después de medianoche. Se pagó solo antes de terminar la instalación.»" data-en="“I spend thousands on Instagram ads. Within the first week of Citamática, three bookings came from messages that arrived after midnight. It paid for itself before onboarding even finished.”">«Gasto miles en anuncios de Instagram cada mes. La fuga nunca fueron los anuncios — era que nadie respondía los DM lo suficientemente rápido en la noche. Literalmente pagábamos para mandar pacientes a la competencia. En la primera semana con Citamática, tres citas salieron de mensajes que llegaron después de medianoche. Se pagó solo antes de terminar la instalación.»</p>
+            <footer><span class="quote__av">D</span><span class="quote__who"><strong>Dra. Andrea Rojas</strong><span data-es="Fundadora · Clínica Dermatológica, Santa Ana" data-en="Founder · Skin Clinic, Santa Ana">Fundadora · Clínica Dermatológica, Santa Ana</span></span></footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--alt" id="faq">
+      <div class="container container--narrow">
+        <div class="section__head" data-reveal>
+          <span class="eyebrow" data-es="Preguntas frecuentes" data-en="FAQ">Preguntas frecuentes</span>
+          <h2 data-es="Tus preguntas, respondidas" data-en="Questions, answered">Tus preguntas, respondidas</h2>
+        </div>
+        <div class="faq">
+          <details class="faq__item" data-reveal><summary data-es="¿Usa el número de WhatsApp de mi propia clínica?" data-en="Does it use my clinic's own WhatsApp number?">¿Usa el número de WhatsApp de mi propia clínica?</summary><p data-es="Sí. Citamática funciona sobre el número de WhatsApp Business de tu clínica, así los pacientes hablan con tu marca — nunca con un número raro." data-en="Yes. Citamática runs on your clinic's WhatsApp Business number, so patients talk to your brand — never a random number.">Sí. Citamática funciona sobre el número de WhatsApp Business de tu clínica, así los pacientes hablan con tu marca — nunca con un número raro.</p></details>
+          <details class="faq__item" data-reveal><summary data-es="¿Da consejos médicos?" data-en="Will it give medical advice?">¿Da consejos médicos?</summary><p data-es="Nunca. Citamática solo maneja agenda, precios e información general. Cualquier cosa clínica se pasa directo a tu equipo." data-en="Never. Citamática only handles scheduling, prices, and general info. Anything clinical is passed straight to your staff.">Nunca. Citamática solo maneja agenda, precios e información general. Cualquier cosa clínica se pasa directo a tu equipo.</p></details>
+          <details class="faq__item" data-reveal><summary data-es="¿Cuánto tarda la instalación?" data-en="How long does setup take?">¿Cuánto tarda la instalación?</summary><p data-es="Normalmente unos días. Recopilamos tus tratamientos, precios y horarios, configuramos Citamática y la probamos a fondo antes de salir en vivo." data-en="Usually a few days. We collect your treatments, prices and hours, configure Citamática, and test it thoroughly before going live.">Normalmente unos días. Recopilamos tus tratamientos, precios y horarios, configuramos Citamática y la probamos a fondo antes de salir en vivo.</p></details>
+          <details class="faq__item" data-reveal><summary data-es="¿Puede un humano tomar el control de un chat?" data-en="Can a human take over a chat?">¿Puede un humano tomar el control de un chat?</summary><p data-es="Cuando quieras. Tu equipo puede entrar a cualquier conversación al instante, y Citamática cede el paso sin problema." data-en="Anytime. Your team can jump into any conversation instantly, and Citamática hands off smoothly.">Cuando quieras. Tu equipo puede entrar a cualquier conversación al instante, y Citamática cede el paso sin problema.</p></details>
+          <details class="faq__item" data-reveal><summary data-es="¿Y si quiero cancelar?" data-en="What if I want to cancel?">¿Y si quiero cancelar?</summary><p data-es="Sin amarres largos — es mes a mes después de la instalación. Pero la mayoría se queda: la fuga vuelve apenas se apaga Citamática." data-en="No long lock-in — it's month-to-month after setup. But most clinics stay: the leak returns the moment Citamática is switched off.">Sin amarres largos — es mes a mes después de la instalación. Pero la mayoría se queda: la fuga vuelve apenas se apaga Citamática.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section cta" id="contact">
+      <div class="container cta__grid">
+        <div class="cta__copy" data-reveal>
+          <span class="eyebrow" data-es="Diagnóstico de fuga gratis" data-en="Free Revenue-Leak Audit">Diagnóstico de fuga gratis</span>
+          <h2 data-es="Mirá exactamente cuánto está perdiendo tu clínica — antes de gastar un solo colón." data-en="See exactly how much your clinic is losing — before you spend a single colón.">Mirá exactamente cuánto está perdiendo tu clínica — antes de gastar un solo colón.</h2>
+          <p data-es="Llená el formulario y te enviamos un estimado de una página del ingreso que se escapa por mensajes sin responder, ausencias y pacientes que no volvieron — y cómo Citamática recupera la mayoría. Es gratis y no pagás nada hasta que funcione. ¿Preferís chatear? Tocá WhatsApp." data-en="Fill in the form and we'll send you a 1-page estimate of the revenue slipping away — plus exactly how Citamática recovers most of it. It's free, and you pay nothing until it works. Prefer to chat? Tap WhatsApp.">Llená el formulario y te enviamos un estimado de una página del ingreso que se escapa por mensajes sin responder, ausencias y pacientes que no volvieron — y cómo Citamática recupera la mayoría. Es gratis y no pagás nada hasta que funcione. ¿Preferís chatear? Tocá WhatsApp.</p>
+          <a href="#" class="btn btn--whatsapp" id="waBtn" data-es="Escribinos por WhatsApp" data-en="Chat on WhatsApp">Escribinos por WhatsApp</a>
+          <ul class="cta__assure">
+            <li data-es="✓ Sin compromiso" data-en="✓ No obligation">✓ Sin compromiso</li>
+            <li data-es="✓ Respondemos en 24h" data-en="✓ Reply within 24h">✓ Respondemos en 24h</li>
+            <li data-es="✓ Hecho para tu clínica" data-en="✓ Built for your clinic">✓ Hecho para tu clínica</li>
+          </ul>
+        </div>
+
+        <form class="card form" id="leadForm" novalidate>
+          <div class="field">
+            <label for="name" data-es="Tu nombre" data-en="Your name">Tu nombre</label>
+            <input id="name" name="name" type="text" required data-es-ph="ej. Laura Jiménez" data-en-ph="e.g. Laura Jimenez" />
+          </div>
+          <div class="field">
+            <label for="clinic" data-es="Nombre de la clínica" data-en="Clinic name">Nombre de la clínica</label>
+            <input id="clinic" name="clinic" type="text" required data-es-ph="ej. Clínica Glow" data-en-ph="e.g. Glow Clinic" />
+          </div>
+          <div class="field">
+            <label for="phone" data-es="Número de WhatsApp" data-en="WhatsApp number">Número de WhatsApp</label>
+            <input id="phone" name="phone" type="tel" required data-es-ph="ej. 8888 8888" data-en-ph="e.g. +506 8888 8888" />
+          </div>
+          <div class="field">
+            <label for="city" data-es="Ciudad" data-en="City">Ciudad</label>
+            <input id="city" name="city" type="text" data-es-ph="ej. San José" data-en-ph="e.g. San Jose" />
+          </div>
+          <div class="field field--full">
+            <label for="message" data-es="¿Cuál es tu mayor reto ahora?" data-en="What's your biggest challenge right now?">¿Cuál es tu mayor reto ahora?</label>
+            <textarea id="message" name="message" rows="3" data-es-ph="Contanos sobre tu clínica y qué te gustaría resolver..." data-en-ph="Tell us about your clinic and what you'd like to fix..."></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full" id="formSubmit" data-es="Enviar y recibir mi diagnóstico gratis" data-en="Send & get my free audit">Enviar y recibir mi diagnóstico gratis</button>
+          <p class="form__note" data-es="Al enviar, aceptás que te contactemos sobre Citamática. Respetamos tu privacidad." data-en="By sending, you agree to be contacted about Citamática. We respect your privacy.">Al enviar, aceptás que te contactemos sobre Citamática. Respetamos tu privacidad.</p>
+          <div class="form__success" id="formSuccess" hidden>
+            <strong data-es="✓ ¡Gracias! Te contactamos en menos de 24 horas." data-en="✓ Thank you! We'll be in touch within 24 hours.">✓ ¡Gracias! Te contactamos en menos de 24 horas.</strong>
+            <span data-es="También podés escribirnos al instante por WhatsApp." data-en="You can also reach us instantly on WhatsApp.">También podés escribirnos al instante por WhatsApp.</span>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="brand brand--footer"><span class="brand__text">Cita<span class="brand__accent">mática</span></span></span>
+        <p data-es="El motor de citas por WhatsApp para clínicas en Costa Rica. Respondé. Agendá. Recuperá." data-en="The WhatsApp booking engine for Costa Rican clinics. Reply. Book. Win them back.">El motor de citas por WhatsApp para clínicas en Costa Rica. Respondé. Agendá. Recuperá.</p>
+      </div>
+      <div class="footer__links">
+        <a href="#solution" data-es="Solución" data-en="Solution">Solución</a>
+        <a href="#cases" data-es="Casos" data-en="Case Studies">Casos</a>
+        <a href="#pricing" data-es="Precios" data-en="Pricing">Precios</a>
+        <a href="#contact" data-es="Contacto" data-en="Contact">Contacto</a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span data-es="© 2026 Citamática. Todos los derechos reservados." data-en="© 2026 Citamática. All rights reserved.">© 2026 Citamática. Todos los derechos reservados.</span>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="#" class="fab" id="fabWa" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="#fff"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.516 5.26l-.999 3.648 3.973-1.115zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.247-.694.247-1.289.173-1.413z"/></svg>
+  </a>
+
+  <script src="js/main.js"></script>
+  <script type="module" src="js/motion-enhance.js"></script>
+</body>
+</html>
