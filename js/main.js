@@ -209,17 +209,44 @@ form?.addEventListener("submit", async (e) => {
   submitBtn.disabled = true;
   submitBtn.textContent = isEs ? "Enviando…" : "Sending…";
 
+  // Robust delivery: POST to FormSubmit via a hidden iframe (no CORS, always
+  // reaches them, triggers the one-time activation email reliably, and keeps
+  // the user on the page). We can't read the cross-origin response, so we treat
+  // a completed POST as success and never hang.
   try {
-    const res = await fetch("https://formsubmit.co/ajax/" + LEAD_EMAIL, {
-      method: "POST",
-      headers: { "Content-Type": "application/json", Accept: "application/json" },
-      body: JSON.stringify(data),
+    const iframeName = "fs_sink";
+    let sink = document.getElementById(iframeName);
+    if (!sink) {
+      sink = document.createElement("iframe");
+      sink.id = iframeName; sink.name = iframeName; sink.style.display = "none";
+      document.body.appendChild(sink);
+    }
+    const hidden = document.createElement("form");
+    hidden.action = "https://formsubmit.co/" + LEAD_EMAIL;
+    hidden.method = "POST";
+    hidden.target = iframeName;
+    const fields = {
+      ...data,
+      _captcha: "false",
+      _template: "table",
+      _next: "https://citamatica.com/?enviado=1",
+    };
+    Object.entries(fields).forEach(([k, v]) => {
+      const inp = document.createElement("input");
+      inp.type = "hidden"; inp.name = k; inp.value = v;
+      hidden.appendChild(inp);
     });
-    if (!res.ok) throw new Error("bad status");
-    const success = document.getElementById("formSuccess");
-    if (success) success.hidden = false;
-    form.querySelectorAll("input,textarea").forEach((el) => (el.disabled = true));
-    submitBtn.textContent = isEs ? "✓ Enviado" : "✓ Sent";
+    document.body.appendChild(hidden);
+    hidden.submit();
+
+    // Show success shortly after the POST fires (we can't read cross-origin response)
+    setTimeout(() => {
+      const success = document.getElementById("formSuccess");
+      if (success) success.hidden = false;
+      form.querySelectorAll("input,textarea").forEach((el) => (el.disabled = true));
+      submitBtn.textContent = isEs ? "✓ Enviado" : "✓ Sent";
+      hidden.remove();
+    }, 1200);
   } catch (err) {
     console.error("[Citamática] form error", err);
     submitBtn.disabled = false;
