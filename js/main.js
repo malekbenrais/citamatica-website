@@ -3,7 +3,7 @@
    ========================================================= */
 
 // ---- CONFIG: real business WhatsApp number (international, no +). TODO: replace ----
-const WHATSAPP_NUMBER = "50600000000"; // Costa Rica placeholder — user will provide
+const WHATSAPP_NUMBER = "50661619848"; // Citamática Costa Rica WhatsApp
 
 /* ---------------- Language (default: Spanish) ---------------- */
 const LANG_KEY = "citamatica_lang";
